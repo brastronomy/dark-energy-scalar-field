@@ -1,0 +1,5 @@
+# data are downloaded from the original sources
+data/
+__pycache__/
+*.pyc
+.venv/

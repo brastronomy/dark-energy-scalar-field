@@ -40,7 +40,7 @@ The first run downloads about 40 MB of public data into a folder called `data`. 
 | --- | --- | --- |
 | `python dark_energy.py --quick` | table of results | 30 seconds |
 | `python dark_energy.py --check` | repeats calculations already published by DESI | 15 seconds |
-| `python dark_energy.py` | adds the uncertainty of Î» and the charts | 5 minutes |
+| `python dark_energy.py` | adds the uncertainty of λ and the charts | 5 minutes |
 | `python dark_energy.py --all` | does the same for every supernova catalog | 15 minutes |
 | `python dark_energy.py --simulate 200` | creates fake universes and measures the strength of chance | 10 minutes |
 | `python make_figures.py` | redraws the illustrated figures | 1 minute |
@@ -49,14 +49,14 @@ To test another shape for the slope, edit the function `slope` in `dark_energy.p
 
 ## Can you trust the code?
 
-The command `--check` compares this program with table VI of the [DESI DR2 paper](https://arxiv.org/abs/2503.14738). The numbers are the chi-square improvement of the w0â€“wa curve over a cosmological constant:
+The command `--check` compares this program with table VI of the [DESI DR2 paper](https://arxiv.org/abs/2503.14738). The numbers are the chi-square improvement of the w0–wa curve over a cosmological constant:
 
 | Data | Published | This program |
 | --- | --- | --- |
-| DESI | âˆ’4.7 | âˆ’4.66 |
-| DESI + compressed CMB | âˆ’8.0 | âˆ’8.01 |
-| DESI + Pantheon+ | âˆ’4.9 | âˆ’4.90 |
-| DESI + Union3 | âˆ’10.1 | âˆ’10.06 |
+| DESI | −4.7 | −4.66 |
+| DESI + compressed CMB | −8.0 | −8.01 |
+| DESI + Pantheon+ | −4.9 | −4.90 |
+| DESI + Union3 | −10.1 | −10.06 |
 
 ## Data and credits
 
@@ -74,4 +74,3 @@ The sound ruler was calibrated with [CAMB](https://github.com/cmbant/CAMB).
 ## License
 
 The code is under the [MIT License](LICENSE). The text and figures are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
