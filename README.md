@@ -6,11 +6,11 @@ A learning project in cosmology. It asks whether dark energy is constant or slow
 
 **The answer so far: maybe, but the evidence is weak.** A dark energy field that rolls down an exponential slope fits the data slightly better than a cosmological constant. The signal is about 2 sigma, and chance alone produces one like it 1 time in 30. The standard explanation still stands.
 
-**[Read the full study](STUDY.md)** ([PDF](study.pdf)). It starts with a section without equations.
+**[Read the full study](STUDY.md)** ([PDF](study.pdf), [PDF in Portuguese](Dark-energy-study-portuguese-version.pdf)). It starts with a section without equations.
 
 ## Before you rely on this
 
-- **This is an amateur study**, not peer-reviewed research.
+- **This is an amateur study** by Renato Moura Cavalcanti da Silva, not peer-reviewed research.
 - **The model is not new.** The same exponential slope was tested by [Akrami, Alestas and Nesseris (2025)](https://arxiv.org/abs/2504.04226).
 - **It was developed with an AI assistant** (Claude, by Anthropic), which derived the model, wrote the code and drafted the text at my request. I use it to learn.
 - **Corrections are welcome.** If you find a mistake, please open an issue.
@@ -40,7 +40,7 @@ The first run downloads about 40 MB of public data into a folder called `data`. 
 | --- | --- | --- |
 | `python dark_energy.py --quick` | table of results | 30 seconds |
 | `python dark_energy.py --check` | repeats calculations already published by DESI | 15 seconds |
-| `python dark_energy.py` | adds the uncertainty of λ and the charts | 5 minutes |
+| `python dark_energy.py` | adds the uncertainty of λ and the charts | 4 minutes |
 | `python dark_energy.py --all` | does the same for every supernova catalog | 15 minutes |
 | `python dark_energy.py --simulate 200` | creates fake universes and measures the strength of chance | 10 minutes |
 | `python make_figures.py` | redraws the illustrated figures | 1 minute |
